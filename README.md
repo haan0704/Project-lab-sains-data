@@ -12,3 +12,7 @@ Project ini dikembangkan sebagai bagian dari tugas mata kuliah Lab Pemrograman d
 
 Dokumentasi lengkap pengerjaan project dapat diakses melalui tautan berikut:
 	•	Google Docs – https://docs.google.com/document/d/1wFKAErHiS3noagY1NIeC2BowavezCyjSqeshKoAF1dw/edit?usp=drivesdk
+
+	ANGGOTA 
+	- Farhan Muhamad Rizqi
+	- Intan Dyah Larasati
